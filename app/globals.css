@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-navy:        #0B1F3A;
+  --color-navy-hover:  #0F2A4D;
+  --color-accent:      #2563EB;
+  --color-bg-main:     #FFFFFF;
+  --color-bg-section:  #F8FAFC;
+  --color-bg-card:     #EEF2F7;
+  --color-text-head:   #0F172A;
+  --color-text-body:   #334155;
+  --color-text-muted:  #64748B;
+  --color-border:      #CBD5E1;
+
+  --color-low:         #22C55E;
+  --color-medium:      #F59E0B;
+  --color-high:        #EF4444;
+  --color-critical:    #7C3AED;
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-body);
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-text-head;
+  }
+}
+
+.pulsing-red {
+  @apply animate-pulse-threat bg-high;
+}
+
+.live-indicator {
+  @apply animate-live-dot bg-low;
+}

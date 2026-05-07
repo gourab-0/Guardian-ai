@@ -1,36 +1,116 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="https://img.shields.io/badge/GUARDIAN-AI-081526?style=for-the-badge&logo=shield&logoColor=10b981" alt="Guardian AI Logo" />
 
-## Getting Started
+  # Guardian AI
+  **Next-Generation Threat & Crisis Response Dashboard**
 
-First, run the development server:
+  <p align="center">
+    <a href="#about-the-project">About</a> •
+    <a href="#features">Features</a> •
+    <a href="#tech-stack">Tech Stack</a> •
+    <a href="#getting-started">Getting Started</a> •
+    <a href="#architecture">Architecture</a>
+  </p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+  [![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+  [![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org/)
+  [![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+  [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+</div>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛡️ About The Project
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Guardian AI** is a state-of-the-art frontend command center designed for monitoring, forecasting, and neutralizing systemic cyber threats. Built with a premium "glassmorphism" aesthetic, it provides distinct, customized interfaces tailored for **Individual Creators**, **Enterprise Corporations**, and **Federal Government Agencies**.
 
-## Learn More
+Whether you're tracking everyday anomalies or activating National Crisis Protocols, Guardian AI delivers data with clarity, speed, and authority.
 
-To learn more about Next.js, take a look at the following resources:
+### Design Philosophy
+The UI is driven by a deep, technical aesthetic combining frosted glass overlays (`backdrop-blur-xl`), vibrant neon accents (green for nominal, red for critical), and smooth micro-interactions. It's built to look not just like a dashboard, but like a high-tech cinematic interface.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ✨ Key Features
 
-## Deploy on Vercel
+- 🎭 **Segment-Based Routing:** Seamlessly switches context between Standard and Government modes based on the user's selected subscription tier.
+- 🔮 **Neural Anomaly Detection (NAD):** Real-time visualization of systemic baseline deviations and zero-day threat velocity.
+- ⚡ **AI-Recommended Playbooks:** Actionable, automated response protocols allowing operators to approve, reject, or auto-execute mitigation strategies.
+- 🚨 **Crisis Command Activation:** A dedicated "Priority Zero" modal that shifts the entire system state into high-alert mode, syncing with national databases.
+- 💎 **Premium Glassmorphism UI:** Floating navbars, dynamic island-style indicators, and highly readable high-contrast elements even over complex charts.
+- 📊 **Temporal Threat Projections:** Predictive modeling visualizations that forecast incident escalation risk over the next 60 minutes.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🛠️ Tech Stack
+
+This project is built using modern web development standards for maximum performance and type safety:
+
+* **Framework:** [Next.js 14](https://nextjs.org/) (App Router)
+* **Library:** [React](https://reactjs.org/)
+* **Language:** [TypeScript](https://www.typescriptlang.org/)
+* **State Management:** [Zustand](https://zustand-demo.pmnd.rs/) (Lightweight, un-opinionated state management)
+* **Styling:** [Tailwind CSS](https://tailwindcss.com/) (Utility-first CSS framework)
+* **Animations:** [Framer Motion](https://www.framer.com/motion/)
+* **Data Visualization:** [Recharts](https://recharts.org/)
+* **Icons:** [Lucide React](https://lucide.dev/)
+
+---
+
+## 🚀 Getting Started
+
+To get a local copy up and running, follow these simple steps.
+
+### Prerequisites
+
+You need Node.js (v18 or higher) and npm (or pnpm/yarn) installed.
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/guardian-ai.git
+   ```
+
+2. **Navigate to the project directory**
+   ```bash
+   cd guardian-ai-dashboard
+   ```
+
+3. **Install NPM packages**
+   ```bash
+   npm install
+   ```
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open the application**
+   Open [http://localhost:3000](http://localhost:3000) in your browser. 
+
+*Note: The application is entirely frontend-driven. No external databases or backend services are required to experience the UI and simulated state.*
+
+---
+
+## 🏗️ Architecture
+
+* `app/page.tsx`: The root Landing & Pricing Page. Handles plan selection and initialization.
+* `app/dashboard/page.tsx`: The main Dashboard layout container, lazily loading heavy visualization components.
+* `lib/store.ts`: The central Zustand store managing global UI state (`dashboardMode`, `activeTab`, `crisisModeActive`).
+* `components/dashboard/`: Core visualization and interaction components for the standard tier.
+* `components/government/`: High-clearance components specific to the Government tier (e.g., Audit Logs, Role Access Bar).
+* `components/layout/`: Shared structural components like the floating Glassmorphism Navbar and Sidebar.
+
+---
+
+## 🔒 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+<div align="center">
+  <sub>Built with precision for the next generation of security operations.</sub>
+</div>
